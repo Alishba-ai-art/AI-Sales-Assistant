@@ -1,6 +1,10 @@
 # AI Sales Assistant
 
 AI-powered sales conversation analyzer built using Python, Streamlit, and Groq API.
+## Author
+
+Alishba  
+AI & Python Developer
 
 ## Features
 
